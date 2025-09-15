@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Licenças - GYGBacks</title>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lora:ital@0;1&display=swap');
+
+        :root {
+            --primary-color: #9EBEAE; /* Ciano Aconchegante */
+            --secondary-color: #fdfaf6; /* Fundo Creme */
+            --text-color: #4a4a4a; /* Cinza Escuro/Marrom */
+            --accent-color: #d4a373; /* Detalhes em Caramelo */
+            --font-heading: 'Poppins', sans-serif;
+            --font-body: 'Lora', serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: rgba(253, 250, 246, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 1rem 5%;
+            position: sticky; top: 0;
+            width: 100%; z-index: 10;
+            border-bottom: 1px solid rgba(158, 190, 174, 0.2);
+        }
+
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        nav .logo {
+            font-family: var(--font-heading); font-weight: 700;
+            font-size: 1.8rem; color: var(--primary-color); text-decoration: none;
+        }
+        nav ul {
+            list-style: none; display: flex; gap: 2rem;
+        }
+        nav a {
+            text-decoration: none; color: var(--text-color);
+            font-family: var(--font-heading); font-weight: 400;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        main {
+            padding-top: 20px;
+        }
+
+        .license-section {
+            padding: 4rem 10%;
+            text-align: center;
+        }
+
+        .license-section h2 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .license-section > p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto 3rem auto;
+        }
+        
+        .group-card {
+            background: #f4f0ea;
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            margin: 0 auto 3rem auto;
+            max-width: 800px;
+        }
+        
+        .group-card h3 {
+             font-family: var(--font-heading); margin-bottom: 1rem;
+             color: var(--text-color);
+        }
+
+        .group-card p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .element-card {
+            background: #fff; border-radius: 10px;
+            padding: 2rem; text-align: left; margin: 1.5rem auto;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+            border-left: 5px solid var(--primary-color); max-width: 800px;
+        }
+        .element-card h3 {
+            font-family: var(--font-heading); margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        .element-card ul { list-style: none; }
+        .element-card li { margin-bottom: 0.5rem; }
+
+        footer {
+            text-align: center; padding: 2rem 5%;
+            background-color: var(--text-color); color: var(--secondary-color);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">GYGBacks</a>
+            <ul>
+                <li><a href="index.html#produtos">Produtos</a></li>
+                <li><a href="index.html">Voltar ao Início</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="licencas" class="license-section">
+            <h2>Análise de Direitos Autorais e Licenciamento Visual</h2>
+            <p>Esta seção detalha a origem e as permissões de uso dos elementos visuais utilizados neste projeto, conforme solicitado no trabalho acadêmico.</p>
+            
+            <div class="group-card">
+                <h3>Integrantes do Grupo</h3>
+                <p>Gabrielly De Oliveira<br>Guilherme Silvestre<br>Ana Júlia</p>
+            </div>
+
+            <div class="element-card">
+                <h3>Elemento 1: Imagens dos Produtos</h3>
+                <ul>
+                    <li><strong>Fonte:</strong> Diversos sites de receitas e blogs culinários.</li>
+                    <li><strong>Tipo de Licença:</strong> Direitos Autorais Padrão (Copyright).</li>
+                    <li><strong>Explicação de Uso:</strong> As imagens foram utilizadas apenas para fins educacionais e de demonstração neste projeto escolar, sem qualquer intenção comercial.</li>
+                    <li><strong>Citar Autor?:</strong> Sim, em um projeto real, seria obrigatório obter permissão e/ou licença do fotógrafo ou do site de origem.</li>
+                    <li><strong>É Possível Modificar?:</strong> Não sem permissão explícita do detentor dos direitos.</li>
+                </ul>
+            </div>
+
+            <div class="element-card">
+                <h3>Elemento 2: Ícones</h3>
+                <ul>
+                    <li><strong>Fonte:</strong> Font Awesome</li>
+                    <li><strong>Tipo de Licença:</strong> Font Awesome Free License (inclui CC BY 4.0).</li>
+                    <li><strong>Explicação de Uso:</strong> Gratuito para uso comercial e pessoal, com necessidade de atribuição.</li>
+                    <li><strong>Citar Autor?:</strong> Sim, a licença gratuita exige atribuição.</li>
+                    <li><strong>É Possível Modificar?:</strong> Sim, via CSS (cor, tamanho, etc.).</li>
+                </ul>
+            </div>
+
+            <div class="element-card">
+                <h3>Elemento 3: Logotipo (Fictício)</h3>
+                <ul>
+                    <li><strong>Fonte:</strong> Elemento textual criado para o projeto.</li>
+                    <li><strong>Tipo de Licença:</strong> Não se aplica (criação original para o projeto).</li>
+                    <li><strong>Explicação de Uso:</strong> Uso irrestrito dentro deste projeto fictício.</li>
+                    <li><strong>Citar Autor?:</strong> Não é necessário.</li>
+                    <li><strong>É Possível Modificar?:</strong> Sim.</li>
+                </ul>
+            </div>
+            
+            <div class="element-card">
+                <h3>Elemento 4: Vídeo Gráfico (Hero)</h3>
+                <ul>
+                    <li><strong>Fonte:</strong> YouTube</li>
+                    <li><strong>Tipo de Licença:</strong> Creative Commons (Atribuição).</li>
+                    <li><strong>Explicação de Uso:</strong> Vídeos com licença Creative Commons no YouTube permitem a reutilização e incorporação em outros projetos, inclusive comerciais.</li>
+                    <li><strong>Citar Autor?:</strong> Sim, é uma boa prática e muitas vezes exigido pela licença CC-BY citar o canal original.</li>
+                    <li><strong>É Possível Modificar?:</strong> Sim, desde que os termos da licença específica (CC) sejam seguidos.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 GYGBacks. Projeto fictício para fins educacionais.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lora:ital@0;1&display=swap');
+
+:root {
+    --primary-color: #9EBEAE; /* Ciano Aconchegante */
+    --secondary-color: #fdfaf6; /* Fundo Creme */
+    --text-color: #4a4a4a; /* Cinza Escuro/Marrom */
+    --accent-color: #d4a373; /* Detalhes em Caramelo */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Lora', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.animated-background {
+    position: fixed; top: 0; left: 0; width: 100%;
+    height: 100vh;
+    background: radial-gradient(ellipse at bottom, #d4a373 1%, transparent 60%),
+                radial-gradient(ellipse at top, #9ebeae 1%, transparent 70%);
+    background-size: 500% 500%;
+    animation: gradientAnimation 20s ease infinite;
+    z-index: -3; opacity: 0.2;
+}
+
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+header {
+    background-color: rgba(253, 250, 246, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 1rem 5%;
+    position: sticky; top: 0;
+    width: 100%; z-index: 10;
+    border-bottom: 1px solid rgba(158, 190, 174, 0.2);
+}
+
+nav {
+    display: flex; justify-content: space-between; align-items: center;
+}
+nav .logo {
+    font-family: var(--font-heading); font-weight: 700;
+    font-size: 1.8rem; color: var(--primary-color); text-decoration: none;
+}
+nav ul {
+    list-style: none; display: flex; gap: 2rem;
+}
+nav a {
+    text-decoration: none; color: var(--text-color);
+    font-family: var(--font-heading); font-weight: 400;
+    transition: color 0.3s ease;
+}
+nav a:hover {
+    color: var(--accent-color);
+}
+
+main {
+    padding-top: 20px;
+}
+
+/* --- Estilos do Hero com Vídeo --- */
+/* --- Estilos do Hero com Vídeo --- */
+.hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 90vh; /* Altura mínima para o vídeo ter espaço */
+    display: flex; /* Transforma o hero em um container flexível */
+    flex-direction: column; /* Organiza os itens em coluna (vídeo, overlay, conteúdo) */
+    align-items: center; /* Centraliza horizontalmente os itens filhos */
+    justify-content: center; /* Centraliza verticalmente os itens filhos */
+    text-align: center; /* Garante que o texto dentro do hero-content esteja centralizado */
+    padding: 2rem 5%; /* Mantém algum padding nas laterais */
+}
+
+/* Remova o padding-top de main, pois o hero agora gerencia sua própria altura */
+main {
+    padding-top: 0; /* Altere este valor para 0, se ainda não estiver */
+}
+
+/* O restante do CSS para .hero-video-wrapper, .hero-overlay, .hero-content, .hero-content h1, .hero-content p, .btn permanece o mesmo. */
+
+.hero-video-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    pointer-events: none;
+}
+
+.hero-video-wrapper iframe {
+    width: 100vw;
+    height: 56.25vw; /* 16/9 ratio */
+    min-height: 100vh;
+    min-width: 177.77vh; /* 16/9 ratio */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.40);
+    z-index: -1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+.hero-content h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    color: white;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin-bottom: 2rem;
+    margin-left: auto;   /* << ADICIONE ESTA LINHA */
+    margin-right: auto;  /* << ADICIONE ESTA LINHA */
+    font-style: italic;
+    color: #f0f0f0;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+.btn {
+    background-color: var(--primary-color); color: white;
+    padding: 12px 24px; border-radius: 50px; text-decoration: none;
+    font-family: var(--font-heading);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.btn:hover {
+    background-color: #8aab9a; transform: translateY(-3px);
+}
+
+/* --- Estilos para Produtos --- */
+.product-section {
+    padding: 4rem 10%; /* Aumentei o padding lateral de 5% para 10% */
+    text-align: center;
+}
+.product-section h2 {
+    font-family: var(--font-heading); font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.category-filters {
+    margin-bottom: 3rem; display: flex;
+    justify-content: center; gap: 1rem;
+}
+.filter-btn {
+    font-family: var(--font-heading); font-size: 1rem;
+    padding: 10px 20px; border-radius: 30px;
+    border: 1px solid var(--primary-color);
+    background-color: transparent; color: var(--primary-color);
+    cursor: pointer; transition: all 0.3s ease;
+}
+.filter-btn:hover {
+    background-color: var(--primary-color); color: white;
+}
+.filter-btn.active {
+    background-color: var(--primary-color); color: white;
+}
+
+.product-grid {
+    display: grid;
+    /* Para telas pequenas, mantém 1 ou 2 colunas de forma responsiva */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+@media (min-width: 992px) {
+  .product-grid {
+    /* Força a grade a ter sempre 3 colunas iguais */
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.product-card {
+    background-color: #fff; border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    text-align: left; position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card.hide {
+    display: none;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+.product-card img {
+    width: 100%; height: 200px; object-fit: cover;
+}
+.product-info {
+    padding: 1rem 1.2rem;
+}
+.product-info h3 {
+    font-family: var(--font-heading); font-size: 1.2rem;
+    font-weight: 600; margin-bottom: 0.25rem;
+}
+.price {
+    font-family: var(--font-body); font-size: 1.1rem;
+    color: var(--text-color);
+}
+.add-btn {
+    position: absolute; bottom: 1rem; right: 1.2rem;
+    background-color: var(--accent-color); color: white;
+    border: none; border-radius: 50%; width: 40px; height: 40px;
+    font-size: 1rem; cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.add-btn:hover {
+    background-color: #c58d54;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center; padding: 2rem 5%;
+    background-color: var(--text-color); color: var(--secondary-color);
+    font-size: 0.9rem;
+}

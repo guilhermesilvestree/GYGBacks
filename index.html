@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYGBacks - Cookies Artesanais</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="animated-background"></div>
+
+    <header>
+        <nav>
+            <a href="#" class="logo">GYGBacks</a>
+            <ul>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="licencas.html">Licenças (Trabalho)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-video-wrapper">
+                <iframe 
+                    class="hero-video"
+                    src="https://www.youtube.com/embed/DymOqv1AV2E?&autoplay=1&mute=1&controls=0&loop=1&playlist=DymOqv1AV2E&start=360" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="hero-overlay"></div>
+            
+            <div class="hero-content">
+                <h1>O sabor que abraça a alma.</h1>
+                <p>Cookies frescos, feitos com ingredientes de verdade e uma pitada de carinho.</p>
+                <a href="#produtos" class="btn">Veja nossas delícias</a>
+            </div>
+        </section>
+
+        <section id="produtos" class="product-section">
+            <h2>Nossos Produtos</h2>
+            
+            <div class="category-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="cookie">Cookies</button>
+                <button class="filter-btn" data-filter="brownie">Brownies</button>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card" data-category="cookie">
+                    <img src="https://rosetabiscoitos.com.br/cdn/shop/products/Roseta-EstudioCumaru-48.jpg?v=1654711128&width=1445" alt="Cookie de Chocolate">
+                    <div class="product-info">
+                        <h3>Cookie de Chocolate</h3>
+                        <p class="price">R$ 8,00</p>
+                    </div>
+                    <button class="add-btn"><i class="fas fa-plus"></i></button>
+                </div>
+                <div class="product-card" data-category="brownie">
+                    <img src="https://www.receitasnestle.com.br/sites/default/files/styles/recipe_detail_desktop_new/public/srh_recipes/cfbfedfd85d0260c6ee6df707b38be16.jpeg?itok=Pubji7qh" alt="Brownie de Nozes">
+                    <div class="product-info">
+                        <h3>Brownie de Nozes</h3>
+                        <p class="price">R$ 12,00</p>
+                    </div>
+                    <button class="add-btn"><i class="fas fa-plus"></i></button>
+                </div>
+                <div class="product-card" data-category="cookie">
+                    <img src="https://www.receiteria.com.br/wp-content/uploads/cookies-red-velvet-01-730x913.jpg" alt="Cookie Red Velvet">
+                    <div class="product-info">
+                        <h3>Cookie Red Velvet</h3>
+                        <p class="price">R$ 9,00</p>
+                    </div>
+                    <button class="add-btn"><i class="fas fa-plus"></i></button>
+                </div>
+                 <div class="product-card" data-category="cookie">
+                    <img src="https://www.plantte.com/wp-content/uploads/2025/01/cookies-de-aveia-e-banana-simples.jpg" alt="Cookie de Aveia">
+                    <div class="product-info">
+                        <h3>Cookie Vegano de Aveia</h3>
+                        <p class="price">R$ 9,00</p>
+                    </div>
+                    <button class="add-btn"><i class="fas fa-plus"></i></button>
+                </div>
+                 <div class="product-card" data-category="brownie">
+                    <img src="https://palmeirofoods.com/wp-content/uploads/2014/07/white-chocolate-brownies-resize-8.webp" alt="Brownie de Chocolate Branco">
+                    <div class="product-info">
+                        <h3>Brownie de Chocolate Branco</h3>
+                        <p class="price">R$ 12,00</p>
+                    </div>
+                    <button class="add-btn"><i class="fas fa-plus"></i></button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 GYGBacks. Projeto fictício para fins educacionais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
